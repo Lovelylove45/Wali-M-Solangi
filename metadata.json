@@ -1,0 +1,6 @@
+{
+  "name": "My General Store Manager",
+  "description": "Offline general store management app for daily sales, product stock, customer Khata, purchases, expenses, and profit and loss reports in PKR with English and Urdu support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
